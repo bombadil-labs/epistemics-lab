@@ -1,0 +1,6 @@
+__pycache__/
+*.parquet
+*.duckdb*
+*.jsonl
+.env*
+.venv/
