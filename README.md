@@ -1,4 +1,4 @@
-<img src="ghost/gap.svg" align="right" width="94" alt="A hand-traced gap in a map of journal readership">
+<img align="right" width="84" height="84" src="assets/lab-seal.svg" alt="">
 
 # Epistemics Lab
 
