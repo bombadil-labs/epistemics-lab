@@ -18,6 +18,14 @@ class Lab(unittest.TestCase):
         self.assertEqual(rows[3],(1965,259,3612314,71.70))
         self.assertEqual(rows[-1],(2020,1329,52459363,25.33))
 
+    def test_variants(self):
+        from ghost.variants import PAIRS, rates as variant
+        for name in PAIRS:
+            rows=variant(name)
+            self.assertEqual(max(rows,key=lambda r:r[3])[0],1965)
+            self.assertTrue(.34<=rows[-1][3]/rows[3][3]<.385)
+        self.assertEqual(variant('noun_en')[3][1],201)
+
     @unittest.skipUnless(duckdb,'optional DuckDB')
     def test_synthetic(self):
         from commons.study import stats
