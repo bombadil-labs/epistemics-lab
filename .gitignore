@@ -4,3 +4,4 @@ __pycache__/
 *.jsonl
 .env*
 .venv/
+ghost/review/verify_results.json

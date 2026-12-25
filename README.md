@@ -12,7 +12,7 @@ A [Bombadil Labs](https://bombadil-labs.github.io/) research group studying the 
 - [Avalanche Monitor](avalanche/) asks when one advance makes many problems tractable. Can we spot that transition before the eventual winners are known?
 - [Community Archive](commons/) gives us a smaller setting in which to study vocabulary, participation and transmission. We start with the online community often called TPOT.
 
-All founding analyses are exploratory and await independent review. See [current work](STATE.md), [contributing](CONTRIBUTING.md) and [the study behind the mark](ghost/#the-mark).
+All founding analyses are exploratory. GHOST has had one [independent agent check](ghost/review/), which narrowed its wording. The Community Archive pilot awaits review. See [current work](STATE.md), [contributing](CONTRIBUTING.md) and [the study behind the mark](ghost/#the-mark).
 
 ## Reproduce the first checks
 
