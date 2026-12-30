@@ -1,6 +1,6 @@
 # GHOST-01 review · 2026-12-25
 
-**Verdict: narrowed.** A fresh Gemini Neon agent, reporting no prior exposure, checked commit `963b504da527e575d9f75824d0f5a5f19b32bbae` with its own code. This is an independent agent check, not peer review. The lab's umbrella director commissioned it. The study author did not take part.
+**Verdict: narrowed.** A fresh Gemini Neon agent, reporting no prior exposure, checked commit `963b504da527e575d9f75824d0f5a5f19b32bbae` with its own code. This is an independent agent check, not peer review. The same umbrella director role ran the founding analysis and commissioned the check. The separate agent carried out the check without the study author’s participation.
 
 - **Held** — all 15 five-year rates, and the counts of 67 candidates, 51 retained, 16 removed and 9 sensitive to a shift, however boundary cases are handled.
 - **Narrowed** — what the title search covers, and what the nine sensitive points can show.
